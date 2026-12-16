@@ -258,4 +258,4 @@ Implementation note: Component HTML files referenced above have not been supplie
 
 ## Wordmark (provisional reference)
 
-Use the shared `assets/wordmark.css` for all live header/footer SWAIN wordmarks. IBM Plex Sans KR, 400, 20px / 24px, tracking 0.24em. This is a sans-serif approximation of the user-selected visual reference, not a confirmed identification of its original font. Keep the editorial heading typography unchanged.
+Use the shared `assets/wordmark.css` for all live header/footer SWAIN wordmarks. The reference is the original ChatGPT three-image homepage mockup, which rendered literal spaced uppercase text using the chat UI's default medium-weight typography, not the Stitch logo. Use native UI sans-serif, 500, 16px / 24px, tracking 0.30em as a visual approximation. The exact chat UI font is not confirmed and the native font can vary by operating system. Keep the editorial heading typography unchanged.
