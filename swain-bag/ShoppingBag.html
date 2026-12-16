@@ -1,0 +1,334 @@
+<!DOCTYPE html><html lang="ko"><head>
+  <meta name="robots" content="noindex,nofollow">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SWAIN — 장바구니</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#243447',
+        'light-on-primary': '#F7F6F3',
+        'light-primary-container': '#32465E',
+        'light-on-primary-container': '#E6E9EC',
+        'light-secondary': '#5A5D63',
+        'light-on-secondary': '#F7F6F3',
+        'light-secondary-container': '#ECEAE5',
+        'light-on-secondary-container': '#18191B',
+        'light-tertiary': '#4E2A2E',
+        'light-on-tertiary': '#F7F6F3',
+        'light-tertiary-container': '#683C40',
+        'light-on-tertiary-container': '#F5E6E7',
+        'light-error': '#9E2A2B',
+        'light-on-error': '#F7F6F3',
+        'light-error-container': '#F9E2E2',
+        'light-on-error-container': '#6B1617',
+        'light-background': '#F7F6F3',
+        'light-on-background': '#18191B',
+        'light-surface': '#F7F6F3',
+        'light-surface-dim': '#E2DFD9',
+        'light-surface-bright': '#FAF9F7',
+        'light-surface-container-lowest': '#FAF9F7',
+        'light-surface-container-low': '#ECEAE5',
+        'light-surface-container': '#E6E9EC',
+        'light-surface-container-high': '#DFDCD6',
+        'light-surface-container-highest': '#D8D6D0',
+        'light-on-surface': '#18191B',
+        'light-surface-variant': '#ECEAE5',
+        'light-on-surface-variant': '#5A5D63',
+        'light-outline': '#767980',
+        'light-outline-variant': '#D8D6D0',
+        'light-inverse-surface': '#18191B',
+        'light-inverse-on-surface': '#F7F6F3',
+        'light-inverse-primary': '#B8C5D4',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#B8C5D4',
+        'dark-on-primary': '#18191B',
+        'dark-primary-container': '#243447',
+        'dark-on-primary-container': '#E6E9EC',
+        'dark-secondary': '#B4B7BD',
+        'dark-on-secondary': '#18191B',
+        'dark-secondary-container': '#2C2E33',
+        'dark-on-secondary-container': '#ECEAE5',
+        'dark-tertiary': '#D9B4B7',
+        'dark-on-tertiary': '#3A1C1F',
+        'dark-tertiary-container': '#4E2A2E',
+        'dark-on-tertiary-container': '#F5E6E7',
+        'dark-error': '#F2B8B5',
+        'dark-on-error': '#601410',
+        'dark-error-container': '#8C1D18',
+        'dark-on-error-container': '#F9DEDC',
+        'dark-background': '#161719',
+        'dark-on-background': '#ECEAE5',
+        'dark-surface': '#161719',
+        'dark-surface-dim': '#161719',
+        'dark-surface-bright': '#2A2C30',
+        'dark-surface-container-lowest': '#111214',
+        'dark-surface-container-low': '#1E2023',
+        'dark-surface-container': '#24272B',
+        'dark-surface-container-high': '#2E3136',
+        'dark-surface-container-highest': '#383B41',
+        'dark-on-surface': '#ECEAE5',
+        'dark-surface-variant': '#2E3136',
+        'dark-on-surface-variant': '#B4B7BD',
+        'dark-outline': '#8C8F96',
+        'dark-outline-variant': '#383B41',
+        'dark-inverse-surface': '#ECEAE5',
+        'dark-inverse-on-surface': '#18191B',
+        'dark-inverse-primary': '#243447',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '0px',
+        'DEFAULT': '0px',
+        'md': '0px',
+        'lg': '0px',
+        'xl': '0px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '56px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"IBM Plex Sans KR"', 'sans-serif'],
+        'body': ['"IBM Plex Sans KR"', 'sans-serif'],
+        'label': ['"IBM Plex Sans KR"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['42px', { lineHeight: '52px', letterSpacing: '-0.4px', fontWeight: '400' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.2px', fontWeight: '400' }],
+        'display-md': ['32px', { lineHeight: '40px', letterSpacing: '-0.3px', fontWeight: '400' }],
+        'display-md-mobile': ['26px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '400' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.2px', fontWeight: '400' }],
+        'headline-md': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-lg': ['15px', { lineHeight: '25px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '23px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&amp;family=Noto+Serif+KR:wght@400;500&amp;family=IBM+Plex+Sans+KR:wght@300;400;500&amp;family=IBM+Plex+Mono:wght@400&amp;display=swap" rel="stylesheet">
+  <style>.font-serif-kr { font-family: "Noto Serif KR", "Cormorant Garamond", serif; } .font-mono-plate { font-family: "IBM Plex Mono", monospace; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-background text-light-on-background min-h-[1024px] flex flex-col font-body antialiased" data-stitch-vh="min-h-[1024px]===min-h-screen">
+  <div role="note" style="text-align:center;padding:6px 12px;font:12px/1.6 sans-serif;background:#ECEAE5;color:#5A5D63">디자인 미리보기 · 상품 및 예약 정보는 예시이며 실제 예약·결제는 불가합니다.</div>
+
+  <!-- Shared Centered Wordmark Header -->
+  <header class="bg-light-background/95 backdrop-blur-sm sticky top-0 z-30 border-b border-light-outline-variant">
+    <div class="max-w-[1440px] mx-auto px-6 md:px-14 h-16 grid grid-cols-3 items-center">
+      <nav aria-label="Left Navigation" class="hidden md:flex items-center gap-8">
+        <a href="../swain-collection/Collection.html" class="text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors">컬렉션</a>
+        <a href="../swain-collection/Collection.html#necktie" class="text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors">넥타이</a>
+        <a href="../swain-collection/Collection.html#bowtie" class="text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors">보타이</a>
+      </nav>
+      <div class="md:hidden">
+        <a href="../swain-collection/Collection.html" class="text-label-lg text-light-on-surface">컬렉션</a>
+      </div>
+
+      <div class="text-center">
+        <a href="../index.html" class="font-display text-headline-lg tracking-widest text-light-on-surface uppercase">SWAIN</a>
+      </div>
+
+      <nav aria-label="Right Navigation" class="flex items-center justify-end gap-8">
+        <a href="../swain-rental-guide/RentalGuide.html" class="hidden md:inline text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors">대여 안내</a>
+        <a href="../swain-lookup/ReservationLookup.html" class="hidden sm:inline text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors">예약 조회</a>
+        <a href="../swain-bag/ShoppingBag.html" class="text-label-lg text-light-on-surface border-b border-light-on-surface pb-0.5 tabular-nums">장바구니 (2)</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-[1440px] w-full mx-auto px-6 md:px-14 py-12 md:py-16">
+    <div class="border-b border-light-outline-variant pb-8 mb-12 flex flex-col md:flex-row md:items-end justify-between gap-4">
+      <div class="flex flex-col gap-2">
+        <span class="font-mono-plate text-label-sm text-light-primary uppercase">SHOPPING BAG</span>
+        <h1 class="font-serif-kr text-display-md-mobile md:text-display-lg text-light-on-surface">장바구니</h1>
+      </div>
+      <span id="bag-summary-count" class="font-mono-plate text-label-sm text-light-on-surface-variant tabular-nums">2 ITEMS SELECTED</span>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+
+      <!-- Left: Selected Items & Reservation Date Modification -->
+      <div class="lg:col-span-7 flex flex-col gap-8">
+        <div class="flex flex-wrap items-center justify-between gap-4 bg-light-surface-container-low p-5 border border-light-outline-variant">
+          <div class="flex flex-col gap-1">
+            <span class="font-mono-plate text-label-sm text-light-on-surface-variant">선택된 예약 일정</span>
+            <span class="text-title-md text-light-on-surface tabular-nums">2027. 02. 14</span>
+          </div>
+          <div class="flex items-center gap-3">
+            <label for="bag-date" class="font-mono-plate text-label-sm text-light-on-surface-variant">일정 변경</label>
+            <input id="bag-date" type="date" value="2027-02-14" class="border border-light-outline-variant bg-light-surface-container-lowest px-3 py-1.5 text-body-sm text-light-on-surface tabular-nums focus:border-light-primary focus:ring-0">
+          </div>
+        </div>
+
+        <div id="bag-items" class="divide-y divide-light-outline-variant border-t border-b border-light-outline-variant">
+          <div class="bag-item py-7 grid grid-cols-12 gap-6 items-center">
+            <a href="../swain-product-detail/ProductDetail.html" class="col-span-3 sm:col-span-2 aspect-[3/4] bg-light-surface-container-low overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCNcJR9scGhszTKLpWEDGP-BIeE5Y_Yy7NFB-f1U0Bui3TBQi6iCXYpeCmMB7HyljMKj7ir3IH6428X2d4-snsO3DOqMVyVVhAq22YC1VcN6_XCii3lLi-DaPMPoxtjYaRYhSf6uBZCbFW26l9eGJZxsYD29m6cAr5y9gROCHZl6-jmqi4hDaPwgGS1HdpNGDpGs1ZYLK1RrO--lyhQgFBiRTum8UZUbWpn8zydehVDEQViSiUDC_XknQ" alt="에르메스 헤비 트윌 실크 타이 딥 네이비" class="w-full h-full object-cover">
+            </a>
+            <div class="col-span-7 sm:col-span-8 flex flex-col gap-1.5">
+              <span class="font-mono-plate text-label-sm uppercase text-light-on-surface-variant">HERMÈS</span>
+              <a href="../swain-product-detail/ProductDetail.html" class="text-title-md text-light-on-surface hover:underline">헤비 트윌 실크 타이 — 딥 네이비</a>
+              <span class="text-body-sm text-light-on-surface-variant">폭 8.0cm · 2027. 02. 14 예약 가능</span>
+            </div>
+            <div class="col-span-2 flex flex-col items-end gap-3">
+              <span class="font-mono-plate text-body-sm text-light-on-surface tabular-nums">₩50,000</span>
+              <button type="button" class="remove-bag-btn text-label-sm text-light-on-surface-variant hover:text-light-on-surface border-b border-light-outline-variant">삭제</button>
+            </div>
+          </div>
+
+          <div class="bag-item py-7 grid grid-cols-12 gap-6 items-center">
+            <a href="../swain-product-detail/ProductDetail.html" class="col-span-3 sm:col-span-2 aspect-[3/4] bg-light-surface-container-low overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBYVWDssGxSX_me-FuwsaCRH79FRy46kOG86gxo3ZMaqcyyVQIEPBR4mK7pcxk_FhUe9xTNW8bR-KDyVW9hyJ5YsUWfztj6kZKkcWFnYCLM0i7VAottlu5d_Amw8lXlsUsbH_FD266qRwkqXzvd4ZsKeZ61y2HiTsAPAVC4cwrycsy12QTzok8QKG2A7noXEBFCm1yipJXsGWeTebM-Aa3vLrtMc7RBOL2k269wXPMRrkWI6Yw_kjEYvpgCLdvJ8A" alt="버버리 바라테아 실크 셀프 보타이 블랙" class="w-full h-full object-cover">
+            </a>
+            <div class="col-span-7 sm:col-span-8 flex flex-col gap-1.5">
+              <span class="font-mono-plate text-label-sm uppercase text-light-on-surface-variant">BURBERRY</span>
+              <a href="../swain-product-detail/ProductDetail.html" class="text-title-md text-light-on-surface hover:underline">바라테아 실크 셀프 보타이 — 블랙</a>
+              <span class="text-body-sm text-light-on-surface-variant">높이 6.0cm · 2027. 02. 14 예약 가능</span>
+            </div>
+            <div class="col-span-2 flex flex-col items-end gap-3">
+              <span class="font-mono-plate text-body-sm text-light-on-surface tabular-nums">₩50,000</span>
+              <button type="button" class="remove-bag-btn text-label-sm text-light-on-surface-variant hover:text-light-on-surface border-b border-light-outline-variant">삭제</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex items-center justify-between pt-2">
+          <a href="../swain-collection/Collection.html" class="text-label-lg text-light-on-surface border-b border-light-on-surface pb-0.5 hover:text-light-primary hover:border-light-primary transition-colors">
+            컬렉션에서 품목 추가하기 →
+          </a>
+          <span class="text-body-sm text-light-on-surface-variant">최대 4점까지 한 번에 예약할 수 있습니다.</span>
+        </div>
+      </div>
+
+      <!-- Right: Pricing Summary & Checkout CTA -->
+      <aside class="lg:col-span-5 bg-light-surface-container-low p-8 border border-light-outline-variant lg:sticky lg:top-24">
+        <div class="flex items-baseline justify-between border-b border-light-outline-variant pb-4 mb-6">
+          <h2 class="text-headline-md text-light-on-surface">요금 요약</h2>
+          <span class="font-mono-plate text-label-sm text-light-on-surface-variant">TIER PRICING</span>
+        </div>
+
+        <div class="grid grid-cols-4 gap-2 text-center tabular-nums mb-6 pb-6 border-b border-light-outline-variant">
+          <div class="tier-cell p-2.5 border border-light-outline-variant bg-light-surface-container-lowest" data-tier="1">
+            <span class="block font-mono-plate text-label-sm text-light-on-surface-variant">1점</span>
+            <span class="text-body-sm text-light-on-surface">₩50,000</span>
+          </div>
+          <div class="tier-cell p-2.5 border border-light-primary bg-light-primary text-light-on-primary" data-tier="2">
+            <span class="block font-mono-plate text-label-sm">2점</span>
+            <span class="text-body-sm">₩90,000</span>
+          </div>
+          <div class="tier-cell p-2.5 border border-light-outline-variant bg-light-surface-container-lowest" data-tier="3">
+            <span class="block font-mono-plate text-label-sm text-light-on-surface-variant">3점</span>
+            <span class="text-body-sm text-light-on-surface">₩135,000</span>
+          </div>
+          <div class="tier-cell p-2.5 border border-light-outline-variant bg-light-surface-container-lowest" data-tier="4">
+            <span class="block font-mono-plate text-label-sm text-light-on-surface-variant">4점</span>
+            <span class="text-body-sm text-light-on-surface">₩180,000</span>
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-3 pb-6 border-b border-light-outline-variant tabular-nums">
+          <div class="flex items-center justify-between text-body-md">
+            <span class="text-light-on-surface-variant">선택 수량</span>
+            <span id="bag-qty" class="text-light-on-surface">2점</span>
+          </div>
+          <div class="flex items-center justify-between text-body-md">
+            <span class="text-light-on-surface-variant">예약 가능 여부</span>
+            <span class="text-light-primary">전체 가능</span>
+          </div>
+        </div>
+
+        <div class="py-6 flex items-baseline justify-between tabular-nums">
+          <span class="text-title-md text-light-on-surface">예상 결제 금액</span>
+          <span id="bag-total" class="font-serif-kr text-display-md text-light-on-surface">₩90,000</span>
+        </div>
+
+        <a href="../swain-checkout/ReservationCheckout.html" class="w-full inline-flex items-center justify-center bg-light-primary text-light-on-primary px-6 py-4 text-label-lg hover:bg-light-primary-container transition-colors">
+          예약 및 결제로 진행하기
+        </a>
+      </aside>
+
+    </div>
+  </main>
+
+  <!-- Shared Minimalist Footer -->
+  <footer class="border-t border-light-outline-variant bg-light-background">
+    <div class="max-w-[1440px] mx-auto px-6 md:px-14 py-10 flex flex-col md:flex-row md:items-center justify-between gap-6">
+      <span class="font-display text-headline-lg tracking-widest text-light-on-surface uppercase">SWAIN</span>
+      <div class="flex flex-wrap items-center gap-8">
+        <a href="../swain-collection/Collection.html" class="text-label-md text-light-on-surface-variant hover:text-light-on-surface">컬렉션</a>
+        <a href="../swain-editorial/EditorialDetail.html" class="text-label-md text-light-on-surface-variant hover:text-light-on-surface">에디토리얼</a>
+        <a href="../swain-rental-guide/RentalGuide.html" class="text-label-md text-light-on-surface-variant hover:text-light-on-surface">대여 안내</a>
+        <a href="../swain-lookup/ReservationLookup.html" class="text-label-md text-light-on-surface-variant hover:text-light-on-surface">예약 조회</a>
+        <a href="../swain-bag/ShoppingBag.html" class="text-label-md text-light-on-surface-variant hover:text-light-on-surface">장바구니</a>
+      </div>
+      <span class="font-mono-plate text-label-sm text-light-on-surface-variant">© 2026 SWAIN</span>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const prices = { 0: 0, 1: 50000, 2: 90000, 3: 135000, 4: 180000 };
+      const container = document.getElementById('bag-items');
+      function updateBag() {
+        const count = Math.min(4, container.querySelectorAll('.bag-item').length);
+        const total = prices[count] || 0;
+        document.getElementById('bag-summary-count').textContent = count + ' ITEMS SELECTED';
+        document.getElementById('bag-qty').textContent = count + '점';
+        document.getElementById('bag-total').textContent = '₩' + total.toLocaleString('ko-KR');
+        document.querySelectorAll('.tier-cell').forEach((cell) => {
+          const active = Number(cell.dataset.tier) === count;
+          cell.classList.toggle('bg-light-primary', active);
+          cell.classList.toggle('text-light-on-primary', active);
+          cell.classList.toggle('border-light-primary', active);
+          cell.classList.toggle('bg-light-surface-container-lowest', !active);
+          cell.classList.toggle('border-light-outline-variant', !active);
+        });
+      }
+      container.addEventListener('click', (e) => {
+        const btn = e.target.closest('.remove-bag-btn');
+        if (!btn) return;
+        btn.closest('.bag-item').remove();
+        updateBag();
+      });
+    })();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,383 @@
+<!DOCTYPE html><html lang="ko"><head>
+  <meta name="robots" content="noindex,nofollow">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SWAIN — 예약 및 결제</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#243447',
+        'light-on-primary': '#F7F6F3',
+        'light-primary-container': '#32465E',
+        'light-on-primary-container': '#E6E9EC',
+        'light-secondary': '#5A5D63',
+        'light-on-secondary': '#F7F6F3',
+        'light-secondary-container': '#ECEAE5',
+        'light-on-secondary-container': '#18191B',
+        'light-tertiary': '#4E2A2E',
+        'light-on-tertiary': '#F7F6F3',
+        'light-tertiary-container': '#683C40',
+        'light-on-tertiary-container': '#F5E6E7',
+        'light-error': '#9E2A2B',
+        'light-on-error': '#F7F6F3',
+        'light-error-container': '#F9E2E2',
+        'light-on-error-container': '#6B1617',
+        'light-background': '#F7F6F3',
+        'light-on-background': '#18191B',
+        'light-surface': '#F7F6F3',
+        'light-surface-dim': '#E2DFD9',
+        'light-surface-bright': '#FAF9F7',
+        'light-surface-container-lowest': '#FAF9F7',
+        'light-surface-container-low': '#ECEAE5',
+        'light-surface-container': '#E6E9EC',
+        'light-surface-container-high': '#DFDCD6',
+        'light-surface-container-highest': '#D8D6D0',
+        'light-on-surface': '#18191B',
+        'light-surface-variant': '#ECEAE5',
+        'light-on-surface-variant': '#5A5D63',
+        'light-outline': '#767980',
+        'light-outline-variant': '#D8D6D0',
+        'light-inverse-surface': '#18191B',
+        'light-inverse-on-surface': '#F7F6F3',
+        'light-inverse-primary': '#B8C5D4',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#B8C5D4',
+        'dark-on-primary': '#18191B',
+        'dark-primary-container': '#243447',
+        'dark-on-primary-container': '#E6E9EC',
+        'dark-secondary': '#B4B7BD',
+        'dark-on-secondary': '#18191B',
+        'dark-secondary-container': '#2C2E33',
+        'dark-on-secondary-container': '#ECEAE5',
+        'dark-tertiary': '#D9B4B7',
+        'dark-on-tertiary': '#3A1C1F',
+        'dark-tertiary-container': '#4E2A2E',
+        'dark-on-tertiary-container': '#F5E6E7',
+        'dark-error': '#F2B8B5',
+        'dark-on-error': '#601410',
+        'dark-error-container': '#8C1D18',
+        'dark-on-error-container': '#F9DEDC',
+        'dark-background': '#161719',
+        'dark-on-background': '#ECEAE5',
+        'dark-surface': '#161719',
+        'dark-surface-dim': '#161719',
+        'dark-surface-bright': '#2A2C30',
+        'dark-surface-container-lowest': '#111214',
+        'dark-surface-container-low': '#1E2023',
+        'dark-surface-container': '#24272B',
+        'dark-surface-container-high': '#2E3136',
+        'dark-surface-container-highest': '#383B41',
+        'dark-on-surface': '#ECEAE5',
+        'dark-surface-variant': '#2E3136',
+        'dark-on-surface-variant': '#B4B7BD',
+        'dark-outline': '#8C8F96',
+        'dark-outline-variant': '#383B41',
+        'dark-inverse-surface': '#ECEAE5',
+        'dark-inverse-on-surface': '#18191B',
+        'dark-inverse-primary': '#243447',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '0px',
+        'DEFAULT': '0px',
+        'md': '0px',
+        'lg': '0px',
+        'xl': '0px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '56px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"IBM Plex Sans KR"', 'sans-serif'],
+        'body': ['"IBM Plex Sans KR"', 'sans-serif'],
+        'label': ['"IBM Plex Sans KR"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['42px', { lineHeight: '52px', letterSpacing: '-0.4px', fontWeight: '400' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.2px', fontWeight: '400' }],
+        'display-md': ['32px', { lineHeight: '40px', letterSpacing: '-0.3px', fontWeight: '400' }],
+        'display-md-mobile': ['26px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '400' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.2px', fontWeight: '400' }],
+        'headline-md': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-lg': ['15px', { lineHeight: '25px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '23px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&amp;family=Noto+Serif+KR:wght@400;500&amp;family=IBM+Plex+Sans+KR:wght@300;400;500&amp;family=IBM+Plex+Mono:wght@400&amp;display=swap" rel="stylesheet">
+  <style>.font-serif-kr { font-family: "Noto Serif KR", "Cormorant Garamond", serif; } .font-mono-plate { font-family: "IBM Plex Mono", monospace; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-background text-light-on-background min-h-[1024px] flex flex-col font-body antialiased" data-stitch-vh="min-h-[1024px]===min-h-screen">
+  <div role="note" style="text-align:center;padding:6px 12px;font:12px/1.6 sans-serif;background:#ECEAE5;color:#5A5D63">디자인 미리보기 · 상품 및 예약 정보는 예시이며 실제 예약·결제는 불가합니다.</div>
+
+  <!-- Shared Centered Wordmark Header -->
+  <header class="bg-light-background/95 backdrop-blur-sm sticky top-0 z-30 border-b border-light-outline-variant">
+    <div class="max-w-[1440px] mx-auto px-6 md:px-14 h-16 grid grid-cols-3 items-center">
+      <div class="flex items-center">
+        <a href="../swain-bag/ShoppingBag.html" class="text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors">← 장바구니</a>
+      </div>
+
+      <div class="text-center">
+        <a href="../index.html" class="font-display text-headline-lg tracking-widest text-light-on-surface uppercase">SWAIN</a>
+      </div>
+
+      <div class="flex items-center justify-end">
+        <span class="font-mono-plate text-label-sm text-light-on-surface-variant uppercase">RESERVATION</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-[1440px] w-full mx-auto px-6 md:px-14 py-12 md:py-16">
+    <div class="mb-12 border-b border-light-outline-variant pb-8">
+      <span class="block font-mono-plate text-label-sm uppercase text-light-primary mb-2">RESERVATION &amp; CHECKOUT</span>
+      <h1 class="font-serif-kr text-display-md-mobile md:text-display-lg text-light-on-surface">예약 및 결제</h1>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+
+      <!-- Left Column: Date, Selected Items, Customer Info -->
+      <div class="lg:col-span-7 flex flex-col gap-12">
+
+        <!-- 1. Event Date Selection -->
+        <section class="flex flex-col gap-4 border-b border-light-outline-variant pb-10">
+          <div class="flex items-baseline justify-between">
+            <h2 class="text-headline-md text-light-on-surface">1. 일정 확인</h2>
+            <span class="font-mono-plate text-label-sm text-light-on-surface-variant">3개월 전 ~ 1주 전 예약 가능</span>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 bg-light-surface-container-low p-6 border border-light-outline-variant">
+            <div class="flex flex-col gap-1.5">
+              <label for="checkout-event-date" class="font-mono-plate text-label-sm text-light-on-surface-variant">예약 날짜</label>
+              <input id="checkout-event-date" type="date" value="2027-02-14" class="border border-light-outline-variant bg-light-surface-container-lowest px-3 py-2 text-title-md text-light-on-surface tabular-nums focus:border-light-primary focus:ring-0">
+            </div>
+            <div class="flex flex-col justify-center gap-1">
+              <span class="font-mono-plate text-label-sm text-light-on-surface-variant">선택된 일정</span>
+              <span id="rental-window-text" class="text-body-md text-light-on-surface tabular-nums">2027. 02. 14</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2. Selected Items -->
+        <section class="flex flex-col gap-6 border-b border-light-outline-variant pb-10">
+          <div class="flex items-baseline justify-between">
+            <h2 class="text-headline-md text-light-on-surface">2. 선택 품목</h2>
+            <span id="item-count-badge" class="font-mono-plate text-label-sm text-light-on-surface-variant tabular-nums">총 2점 선택됨</span>
+          </div>
+
+          <div id="checkout-items" class="divide-y divide-light-outline-variant border-t border-b border-light-outline-variant">
+            <div class="checkout-item py-6 grid grid-cols-12 gap-4 items-center" data-id="hermes-navy">
+              <div class="col-span-3 sm:col-span-2 aspect-[3/4] bg-light-surface-container-low overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCNcJR9scGhszTKLpWEDGP-BIeE5Y_Yy7NFB-f1U0Bui3TBQi6iCXYpeCmMB7HyljMKj7ir3IH6428X2d4-snsO3DOqMVyVVhAq22YC1VcN6_XCii3lLi-DaPMPoxtjYaRYhSf6uBZCbFW26l9eGJZxsYD29m6cAr5y9gROCHZl6-jmqi4hDaPwgGS1HdpNGDpGs1ZYLK1RrO--lyhQgFBiRTum8UZUbWpn8zydehVDEQViSiUDC_XknQ" alt="에르메스 헤비 트윌 실크 타이" class="w-full h-full object-cover">
+              </div>
+              <div class="col-span-7 sm:col-span-8 flex flex-col gap-1">
+                <span class="font-mono-plate text-label-sm uppercase text-light-on-surface-variant">HERMÈS</span>
+                <span class="text-title-md text-light-on-surface">헤비 트윌 실크 타이 — 딥 네이비</span>
+                <span class="text-body-sm text-light-on-surface-variant">폭 8.0cm · 선택일 예약 가능</span>
+              </div>
+              <div class="col-span-2 flex justify-end">
+                <button type="button" class="remove-item-btn text-label-sm text-light-on-surface-variant hover:text-light-on-surface border-b border-light-outline-variant">삭제</button>
+              </div>
+            </div>
+
+            <div class="checkout-item py-6 grid grid-cols-12 gap-4 items-center" data-id="burberry-black">
+              <div class="col-span-3 sm:col-span-2 aspect-[3/4] bg-light-surface-container-low overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBYVWDssGxSX_me-FuwsaCRH79FRy46kOG86gxo3ZMaqcyyVQIEPBR4mK7pcxk_FhUe9xTNW8bR-KDyVW9hyJ5YsUWfztj6kZKkcWFnYCLM0i7VAottlu5d_Amw8lXlsUsbH_FD266qRwkqXzvd4ZsKeZ61y2HiTsAPAVC4cwrycsy12QTzok8QKG2A7noXEBFCm1yipJXsGWeTebM-Aa3vLrtMc7RBOL2k269wXPMRrkWI6Yw_kjEYvpgCLdvJ8A" alt="버버리 바라테아 실크 셀프 보타이" class="w-full h-full object-cover">
+              </div>
+              <div class="col-span-7 sm:col-span-8 flex flex-col gap-1">
+                <span class="font-mono-plate text-label-sm uppercase text-light-on-surface-variant">BURBERRY</span>
+                <span class="text-title-md text-light-on-surface">바라테아 실크 셀프 보타이 — 블랙</span>
+                <span class="text-body-sm text-light-on-surface-variant">높이 6.0cm · 선택일 예약 가능</span>
+              </div>
+              <div class="col-span-2 flex justify-end">
+                <button type="button" class="remove-item-btn text-label-sm text-light-on-surface-variant hover:text-light-on-surface border-b border-light-outline-variant">삭제</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center justify-between gap-4">
+            <span class="text-body-sm text-light-on-surface-variant">최대 4점까지 동시 예약 가능</span>
+            <button id="add-suggestion-btn" type="button" class="text-label-md text-light-on-surface border border-light-outline-variant px-4 py-2 hover:border-light-primary transition-colors">
+              + ZEGNA 버건디 타이 추가
+            </button>
+          </div>
+        </section>
+
+        <!-- 3. Customer Info -->
+        <section class="flex flex-col gap-6">
+          <h2 class="text-headline-md text-light-on-surface">3. 예약자 정보</h2>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+            <div class="flex flex-col gap-1.5">
+              <label for="customer-name" class="text-label-md text-light-on-surface">성함</label>
+              <input id="customer-name" type="text" placeholder="미리보기 전용" class="border border-light-outline-variant bg-light-surface-container-lowest px-4 py-3 text-body-md text-light-on-surface focus:border-light-primary focus:ring-0" readonly autocomplete="off">
+            </div>
+            <div class="flex flex-col gap-1.5">
+              <label for="customer-phone" class="text-label-md text-light-on-surface">연락처</label>
+              <input id="customer-phone" type="tel" placeholder="미리보기 전용" class="border border-light-outline-variant bg-light-surface-container-lowest px-4 py-3 text-body-md text-light-on-surface tabular-nums focus:border-light-primary focus:ring-0" readonly autocomplete="off">
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-1.5">
+            <label for="customer-address" class="text-label-md text-light-on-surface">수령 주소</label>
+            <input id="customer-address" type="text" placeholder="미리보기 전용" class="border border-light-outline-variant bg-light-surface-container-lowest px-4 py-3 text-body-md text-light-on-surface focus:border-light-primary focus:ring-0" readonly autocomplete="off">
+          </div>
+        </section>
+      </div>
+
+      <!-- Right Column: Payment Summary -->
+      <aside class="lg:col-span-5 bg-light-surface-container-low p-8 border border-light-outline-variant lg:sticky lg:top-24">
+        <div class="flex items-baseline justify-between border-b border-light-outline-variant pb-4 mb-6">
+          <h2 class="text-headline-md text-light-on-surface">결제 요약</h2>
+          <span class="font-mono-plate text-label-sm text-light-on-surface-variant">SUMMARY</span>
+        </div>
+
+        <div class="mb-6 pb-6 border-b border-light-outline-variant">
+          <span class="block font-mono-plate text-label-sm text-light-on-surface-variant mb-3">수량별 대여 요금</span>
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 text-center tabular-nums">
+            <div class="tier-box p-2 border border-light-outline-variant bg-light-surface-container-lowest" data-tier="1">
+              <span class="block font-mono-plate text-label-sm text-light-on-surface-variant">1점</span>
+              <span class="text-body-sm text-light-on-surface">₩50,000</span>
+            </div>
+            <div class="tier-box p-2 border border-light-primary bg-light-primary text-light-on-primary" data-tier="2">
+              <span class="block font-mono-plate text-label-sm">2점</span>
+              <span class="text-body-sm">₩90,000</span>
+            </div>
+            <div class="tier-box p-2 border border-light-outline-variant bg-light-surface-container-lowest" data-tier="3">
+              <span class="block font-mono-plate text-label-sm text-light-on-surface-variant">3점</span>
+              <span class="text-body-sm text-light-on-surface">₩135,000</span>
+            </div>
+            <div class="tier-box p-2 border border-light-outline-variant bg-light-surface-container-lowest" data-tier="4">
+              <span class="block font-mono-plate text-label-sm text-light-on-surface-variant">4점</span>
+              <span class="text-body-sm text-light-on-surface">₩180,000</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-3 pb-6 border-b border-light-outline-variant tabular-nums">
+          <div class="flex items-center justify-between text-body-md">
+            <span class="text-light-on-surface-variant">선택 수량</span>
+            <span id="summary-qty" class="text-light-on-surface">2점</span>
+          </div>
+        </div>
+
+        <div class="py-6 flex items-baseline justify-between tabular-nums">
+          <span class="text-title-md text-light-on-surface">총 결제 금액</span>
+          <span id="summary-total" class="font-serif-kr text-display-md text-light-on-surface">₩90,000</span>
+        </div>
+
+        <button id="confirm-reservation-btn" type="button" class="w-full inline-flex items-center justify-center bg-light-primary text-light-on-primary px-6 py-4 text-label-lg hover:bg-light-primary-container transition-colors">
+          <span id="confirm-btn-text">₩90,000 예약 확정하기</span>
+        </button>
+
+        <p id="confirmation-message" hidden class="mt-4 p-4 bg-light-surface-container-lowest border border-light-primary text-body-sm text-light-on-surface">
+          디자인 미리보기입니다. 실제 예약 접수, 결제 및 문자 발송은 이루어지지 않습니다.
+        </p>
+      </aside>
+
+    </div>
+  </main>
+
+  <script data-stitch-original-script="73595f7929e20553===../../images/tie_zegna_burgundy.jpg">
+    (function () {
+      const prices = { 0: 0, 1: 50000, 2: 90000, 3: 135000, 4: 180000 };
+      const itemsContainer = document.getElementById('checkout-items');
+      const addBtn = document.getElementById('add-suggestion-btn');
+      const confirmBtn = document.getElementById('confirm-reservation-btn');
+      const confirmMsg = document.getElementById('confirmation-message');
+
+      function formatKRW(num) { return '₩' + num.toLocaleString('ko-KR'); }
+
+      function updateSummary() {
+        const count = Math.min(4, itemsContainer.querySelectorAll('.checkout-item').length);
+        const total = prices[count] || 0;
+        document.getElementById('item-count-badge').textContent = '총 ' + count + '점 선택됨';
+        document.getElementById('summary-qty').textContent = count + '점';
+        document.getElementById('summary-total').textContent = formatKRW(total);
+        document.getElementById('confirm-btn-text').textContent = formatKRW(total) + ' 예약 확정하기';
+        confirmBtn.disabled = count === 0;
+
+        document.querySelectorAll('.tier-box').forEach((box) => {
+          const active = Number(box.dataset.tier) === count;
+          box.classList.toggle('bg-light-primary', active);
+          box.classList.toggle('text-light-on-primary', active);
+          box.classList.toggle('border-light-primary', active);
+          box.classList.toggle('bg-light-surface-container-lowest', !active);
+          box.classList.toggle('border-light-outline-variant', !active);
+        });
+      }
+
+      itemsContainer.addEventListener('click', (e) => {
+        const btn = e.target.closest('.remove-item-btn');
+        if (!btn) return;
+        btn.closest('.checkout-item').remove();
+        updateSummary();
+      });
+
+      addBtn.addEventListener('click', () => {
+        if (itemsContainer.querySelectorAll('.checkout-item').length >= 4) return;
+        const row = document.createElement('div');
+        row.className = 'checkout-item py-6 grid grid-cols-12 gap-4 items-center';
+        row.innerHTML = `
+          <div class="col-span-3 sm:col-span-2 aspect-[3/4] bg-light-surface-container-low overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBlmk4_Cn6ka0mdZUTGzyTHb2mwddIH551MvdvTTNIIk6mgM-gKHMSNuUMWjyiNcbkrrel5-bOoIZVutg2FrJQRh7MwlF_e10A1Qd3LjvBXNlTLvBUoZVK3ZpkN1bSHUW3PdItAQQXz159WBw9WyxU6dI4qx0tpGlg4axBZOKHoq5ajx0coLE8Ov6avP5AIlFbA0GSe2aKpVGTQHwHtt03SH7j5UzC68CSpdIsQR39PYW--8jQujjV9Xw7yWQ" alt="제냐 자카드 실크 타이" class="w-full h-full object-cover" />
+          </div>
+          <div class="col-span-7 sm:col-span-8 flex flex-col gap-1">
+            <span class="font-mono-plate text-label-sm uppercase text-light-on-surface-variant">ZEGNA</span>
+            <span class="text-title-md text-light-on-surface">자카드 실크 타이 — 딥 버건디</span>
+            <span class="text-body-sm text-light-on-surface-variant">폭 8.0cm · 선택일 예약 가능</span>
+          </div>
+          <div class="col-span-2 flex justify-end">
+            <button type="button" class="remove-item-btn text-label-sm text-light-on-surface-variant hover:text-light-on-surface border-b border-light-outline-variant">삭제</button>
+          </div>
+        `;
+        itemsContainer.appendChild(row);
+        updateSummary();
+      });
+
+      confirmBtn.addEventListener('click', () => {
+        confirmMsg.hidden = false;
+      });
+    })();
+  </script>
+
+
+</body></html>
