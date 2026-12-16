@@ -255,3 +255,7 @@ motion:
 ---
 
 Implementation note: Component HTML files referenced above have not been supplied. This document preserves the provided design-system specification; it is not a confirmation that all mockup business policies have been finalized.
+
+## Wordmark (provisional reference)
+
+Use the shared `assets/wordmark.css` for all live header/footer SWAIN wordmarks. IBM Plex Sans KR, 400, 20px / 24px, tracking 0.24em. This is a sans-serif approximation of the user-selected visual reference, not a confirmed identification of its original font. Keep the editorial heading typography unchanged.

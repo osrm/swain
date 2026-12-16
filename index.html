@@ -41,6 +41,7 @@
   </script>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&amp;family=Noto+Serif+KR:wght@400;500&amp;family=IBM+Plex+Sans+KR:wght@300;400;500&amp;family=IBM+Plex+Mono:wght@400&amp;display=swap" rel="stylesheet">
   <style>[hidden] { display: none !important; }</style>
+<link rel="stylesheet" href="assets/wordmark.css">
 </head>
 <body class="bg-paper text-ink min-h-[1024px] flex flex-col font-sans-ui antialiased" data-stitch-vh="min-h-[1024px]===min-h-screen">
   <div role="note" style="text-align:center;padding:6px 12px;font:12px/1.6 sans-serif;background:#ECEAE5;color:#5A5D63">디자인 미리보기 · 상품 및 예약 정보는 예시이며 실제 예약·결제는 불가합니다.</div>
@@ -58,7 +59,7 @@
       </div>
 
       <div class="text-center">
-        <a href="#top" class="font-serif-editorial text-wordmark text-ink uppercase">SWAIN</a>
+        <a href="#top" class="swain-wordmark">SWAIN</a>
       </div>
 
       <nav aria-label="Right Navigation" class="flex items-center justify-end gap-8">
@@ -71,50 +72,35 @@
 
   <main id="top" class="flex-1">
 
-    <!-- 1. Asymmetric Folio Spread (70% Quiet Editorial / 30% Publication Index) -->
+    <!-- 1. Hero Section (1 Strong Sculptural Still-Life Image) -->
     <section class="max-w-[1440px] mx-auto px-6 md:px-14 pt-10 pb-20 md:pt-14 md:pb-28">
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-stretch">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
 
-        <!-- Left Column: Quiet Headline + Anchored Macro Inset -->
-        <div class="lg:col-span-5 flex flex-col justify-between gap-14 lg:py-2">
-          <div class="flex flex-col gap-6">
-            <div class="flex items-center justify-between border-b border-rule pb-3">
-              <span class="font-mono-plate text-plate text-slate-navy uppercase">CURATED NECKWEAR</span>
-              <span class="font-mono-plate text-plate text-slate-gray">NO. 01</span>
-            </div>
-
-            <h1 class="font-serif-editorial text-hero-sm md:text-hero text-ink pt-2 break-keep">
-              특별한 날을 위한 타이
-            </h1>
-            <p class="text-lead text-slate-gray">
-              스웨인이 고른 넥타이와 보타이.
-            </p>
-
-            <div class="flex items-center gap-10 pt-3">
-              <a href="swain-collection/Collection.html" class="text-nav text-ink border-b border-ink pb-1 hover:text-slate-navy hover:border-slate-navy transition-colors">
-                컬렉션 보기 →
-              </a>
-              <a href="swain-rental-guide/RentalGuide.html" class="text-nav text-slate-gray hover:text-ink transition-colors">
-                대여 안내
-              </a>
-            </div>
+        <!-- Left Column: Quiet Headline & Understated CTAs -->
+        <div class="lg:col-span-5 flex flex-col gap-6">
+          <div class="flex items-center justify-between border-b border-rule pb-3">
+            <span class="font-mono-plate text-plate text-slate-navy uppercase">CURATED NECKWEAR</span>
+            <span class="font-mono-plate text-plate text-slate-gray">NO. 01</span>
           </div>
 
-          <!-- Anchored Macro Plate -->
-          <div class="grid grid-cols-12 gap-5 items-end pt-4 border-t border-rule">
-            <div class="col-span-5 aspect-[3/4] bg-greige overflow-hidden">
-              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBLjok72IEUIKY8AW_0_hlE0029FRy9tyeX5HW3kbqvsBFONPBEjY1-1z8zWyP1o43Ti9Bt9OE_zjKCXAgZ7U0Fzdi2E0Twywl1GdzjfD7aPW-ifzuas9Bi6vmaHdklJgbcSUH5fhZuPHpf9ZPniNPr-29nUKHH8q6nX-NeVtxmoUcReOx-Ja1L-2jnvg9Z0slhP3T5VfHa7MY5xMpnyJNdEW7qFNbwN64eNzs4StyXZQ8vgcFvpvNxhtBJ-g" alt="수작업으로 마감된 네이비 실크 트윌 타이의 뒷면과 키퍼 루프" class="w-full h-full object-cover">
-            </div>
-            <div class="col-span-7 flex flex-col gap-2 pb-1">
-              <span class="font-mono-plate text-plate text-slate-navy uppercase">FIG. 01 — CONSTRUCTION</span>
-              <p class="text-copy text-slate-gray text-balance break-keep">
-                손바느질로 말아 올린 가장자리와 단단한 키퍼 루프.
-              </p>
-            </div>
+          <h1 class="font-serif-editorial text-hero-sm md:text-hero text-ink pt-2 break-keep">
+            특별한 날을 위한 타이
+          </h1>
+          <p class="text-lead text-slate-gray">
+            스웨인이 고른 넥타이와 보타이.
+          </p>
+
+          <div class="flex items-center gap-10 pt-4">
+            <a href="swain-collection/Collection.html" class="text-nav text-ink border-b border-ink pb-1 hover:text-slate-navy hover:border-slate-navy transition-colors">
+              컬렉션 보기 →
+            </a>
+            <a href="swain-rental-guide/RentalGuide.html" class="text-nav text-slate-gray hover:text-ink transition-colors">
+              대여 안내
+            </a>
           </div>
         </div>
 
-        <!-- Right Column: Sculptural Fashion Still Life Plate -->
+        <!-- Right Column: Single Hero Plate -->
         <div class="lg:col-span-7 flex flex-col gap-3">
           <div class="aspect-[4/5] w-full bg-greige overflow-hidden">
             <img src="https://lh3.googleusercontent.com/aida/ALJJyrBgM6th1Sf8ma9X0w1qUuhzrD18oSMqwu9kcZfpIKcU5r_gsFCltlM-WOU-wI88F5Huq-3ubkM-Dfnp9WURWytgNnigBMCEBvD7iwNCcy6gvFLlC2KEpgZKWxJENWB3-cSnvhQjYXp8NKAgnMyjzLDXokLHPJM4rzgXWGpbCQShElBFTZzmC5uSNZFIelAowFzBAtDslDCZYcvr0tQaq5Zn5jweYUC5E9yKwqbivvHo-oucsbhwX14R1hGL0DUUXLZQ" alt="오프화이트 배경 위에 조형적으로 놓인 슬레이트 블루와 에스프레소 브라운 실크 넥타이" class="w-full h-full object-cover">
@@ -128,82 +114,46 @@
       </div>
     </section>
 
-    <!-- 2. Hairline-Divided Editorial Plates & Notes (Warm Pale Greige) -->
+    <!-- 2. Editorial Section 1: Proportion & Weave (Warm Pale Greige) -->
     <section class="bg-greige border-y border-rule py-20 md:py-28">
-      <div class="max-w-[1440px] mx-auto px-6 md:px-14 grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-0">
+      <div class="max-w-[1440px] mx-auto px-6 md:px-14 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
 
-        <!-- Left Plate (7 cols with hairline right divider on desktop) -->
-        <div class="lg:col-span-7 lg:pr-12 lg:border-r lg:border-rule flex flex-col justify-between gap-8">
-          <div class="flex flex-col gap-3">
-            <div class="aspect-[16/9] w-full bg-paper overflow-hidden">
-              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAcnjym4NyNcwY_amx77MkjgaVvq2OtFnmj_lZ_kG5VnJx5_wEbmPcg-QXj2vf3ReGw758ZlLFpnute6UQo8pbjlfCrfeEhJpFcfJMLIENzOYKepvdjVoTDgGq-p0eKQUWn8bpyeMEQru97g-IMgQZpfBMKawBgS2RK5dhC3uFBlcfydH__TQ_PRYmBmH5dgx5DUYcA6WUYOUibnqlibuRcW7MEkbOmmo3rxbqWZ7vvv21pRhAelZA1ej8RqygTWiw" alt="크리스프 화이트 포플린 셔츠 칼라와 차콜 네이비 그레나딘 넥타이" class="w-full h-full object-cover">
-            </div>
-            <div class="flex items-center justify-between font-mono-plate text-plate text-slate-gray pt-1">
-              <span>PLATE 02 — COLLAR &amp; KNOT PROPORTION</span>
-              <span>GRENADINE SILK</span>
-            </div>
+        <div class="lg:col-span-7 flex flex-col gap-3">
+          <div class="aspect-[16/9] w-full bg-paper overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAnYknDE0VLtghg8bil8_W1ssI0ZlHt845hwZs_VjLOLFwPQdBjwgSF7TUVCaiH1VHRgZkCMawTUfw0qlQV5OsEKacIHT5xNYJI9tbAaoM8KcPzl9p9oBjDCX61jM0tkRLmj3-6F-09k2bkBbo7Aj-IlrD0KznnHzkFFTvTgXFjj1jqmGqF2Mk7llBXsNiS1zOdFMOKFcnNN-OhMe52ulBXkfJK1XxTI6QRhUlQWsPtepmT1lCh5TUqbmsOwgYKlQk" alt="화이트 포플린 셔츠 칼라와 차콜 네이비 그레나딘 넥타이" class="w-full h-full object-cover">
           </div>
-
-          <div class="grid grid-cols-1 md:grid-cols-12 gap-6 pt-2 items-start">
-            <div class="md:col-span-5">
-              <h2 class="font-serif-editorial text-chapter text-ink">매듭과 칼라의 비례</h2>
-            </div>
-            <div class="md:col-span-7 flex flex-col gap-4">
-              <p class="text-copy text-slate-gray break-keep">
-                타이 블레이드의 너비와 심지의 탄성은 셔츠 칼라가 열려 있는 각도와 맞물릴 때 비로소 제 균형을 찾습니다. 과한 장식 없이 입체감만 남긴 매듭입니다.
-              </p>
-              <div>
-                <a href="swain-collection/Collection.html#necktie" class="text-nav text-ink border-b border-ink pb-0.5 hover:text-slate-navy hover:border-slate-navy transition-colors">
-                  넥타이 셀렉션 보기 →
-                </a>
-              </div>
-            </div>
+          <div class="flex items-center justify-between font-mono-plate text-plate text-slate-gray pt-1">
+            <span>PLATE 02 — COLLAR &amp; KNOT PROPORTION</span>
+            <span>GRENADINE SILK</span>
           </div>
         </div>
 
-        <!-- Right Column: Two Curated Visual Notes (5 cols) -->
-        <div class="lg:col-span-5 lg:pl-12 flex flex-col justify-between gap-12">
-
-          <!-- Note 01 -->
-          <div class="flex flex-col gap-4 pb-10 border-b border-rule">
-            <div class="flex items-center justify-between font-mono-plate text-plate">
-              <span class="text-slate-navy">NOTE 01 — TEXTURE</span>
-              <span class="text-slate-gray">FIG. 02</span>
-            </div>
-            <div class="aspect-[4/3] w-full bg-paper overflow-hidden">
-              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCUNf8hFB4N5TbjDp4r2wCUfMXDv_WpSaFChh1sazYJrJ2FSpvRbsWfitVs0XIKdaetxTW3swW0AyS-by5OXYnk5lfRvMG6qsZOCKIwzm5FH1QasQZswAysDOUKdz3BSkgvtr59rRxArnevWkclo2fQoRa68JyQJblttlQzWRSaSy4ltsEbPzilEjP6slqA0vTxE5S_ng7G7_UrlChpeGql9595lc0zBMFIF6bfTl2ObRd4IYhARrfiDKIQ6gTS" alt="실크 타이의 직조와 결 클로즈업" class="w-full h-full object-cover">
-            </div>
-            <p class="text-copy text-slate-gray break-keep">
-              실크의 광택을 낮추고 직조의 밀도를 높여, 자연광 아래에서도 깊고 차분한 결이 드러납니다.
-            </p>
+        <div class="lg:col-span-5 flex flex-col gap-5">
+          <span class="font-mono-plate text-plate text-slate-navy uppercase">EDITORIAL NOTE 01</span>
+          <h2 class="font-serif-editorial text-chapter text-ink">매듭과 칼라의 비례</h2>
+          <p class="text-copy text-slate-gray break-keep">
+            타이 블레이드의 너비와 심지의 밀도는 셔츠 칼라가 열려 있는 각도와 맞물릴 때 비로소 제 균형을 찾습니다. 과한 광택 없이 입체감만 남긴 매듭입니다.
+          </p>
+          <div class="flex items-center gap-8 pt-2">
+            <a href="swain-editorial/EditorialDetail.html" class="text-nav text-ink border-b border-ink pb-0.5 hover:text-slate-navy hover:border-slate-navy transition-colors">
+              에디토리얼 보기 →
+            </a>
+            <a href="swain-collection/Collection.html#necktie" class="text-nav text-slate-gray hover:text-ink transition-colors">
+              넥타이 보기
+            </a>
           </div>
-
-          <!-- Note 02 -->
-          <div class="flex flex-col gap-4">
-            <div class="flex items-center justify-between font-mono-plate text-plate">
-              <span class="text-slate-navy">NOTE 02 — PALETTE</span>
-              <span class="text-slate-gray">PLATE 03</span>
-            </div>
-            <div class="aspect-[16/9] w-full bg-paper overflow-hidden">
-              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDSyxaTyink7wUpH_XW9kimZ3u7gpfVGuBzFue8qM-ML9hJUtKEzVL6kah6wFevq5hDBjZJthkGyNsdLDO4HDYHbAzUcm6hWJ9W15_6DpS_vw1nXH8wAFG2b0XiZZx369DGf7MvUDVYV1iHE7qnA4ySG91R_wMhIJ7MoNdZ1B51gLd9hPZ6l5uhN-slNiY-hao2tqlU9i0Z3jw9g-vdC96BS-z3XO43OJyfZPUm7l9MceuGNCcc_895hSQ" alt="올리브 그린 실크 넥타이 스틸 라이프" class="w-full h-full object-cover">
-            </div>
-            <p class="text-copy text-slate-gray break-keep">
-              네이비와 차콜, 올리브와 버건디. 수트 위에서 소란스럽지 않게 온도를 더하는 색조만을 모았습니다.
-            </p>
-          </div>
-
         </div>
 
       </div>
     </section>
 
-    <!-- 3. Bow Tie Curatorial Study (Pale Slate-Mist Band) -->
+    <!-- 3. Editorial Section 2: Self-Tie Bow Tie Study (Pale Slate-Mist) -->
     <section class="bg-slate-mist py-20 md:py-28">
       <div class="max-w-[1440px] mx-auto px-6 md:px-14 flex flex-col gap-10">
 
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-end">
           <div class="lg:col-span-6 flex flex-col gap-3">
-            <span class="font-mono-plate text-plate text-slate-navy uppercase">PLATE 04 — SELF-TIE BOW TIE</span>
+            <span class="font-mono-plate text-plate text-slate-navy uppercase">PLATE 03 — SELF-TIE BOW TIE</span>
             <h2 class="font-serif-editorial text-chapter text-ink">직접 매는 여백</h2>
           </div>
           <div class="lg:col-span-6 flex flex-col md:flex-row md:items-end justify-between gap-6">
@@ -211,17 +161,17 @@
               기성 형태가 아닌 손끝의 비대칭으로 완성되는 실크 보타이. 풀었을 때조차 선이 분명한 조각입니다.
             </p>
             <a href="swain-collection/Collection.html#bowtie" class="text-nav text-ink border-b border-ink pb-1 shrink-0 hover:text-slate-navy hover:border-slate-navy transition-colors">
-              보타이 셀렉션 보기 →
+              보타이 보기 →
             </a>
           </div>
         </div>
 
         <div class="flex flex-col gap-3">
           <div class="aspect-[16/9] w-full bg-paper overflow-hidden">
-            <img src="https://lh3.googleusercontent.com/aida/ALJJyrC1dCeIBhHRIoBSKD7m8Sa__u2iEI-gTrIDJbbkFf9R9hGB787RKxU1tEsFcgQm1Ip_WWquqpRuKoNKCgNl9WQXheexTcz8NetUDPQsrkQ6DPPQrCpY0dW3dAYb9Os2wnBHk7EsRlOsXUsLrTYxxCb0TC4lQOjn-cxzRLGcz3vEted1rajNAslkhfql2MGhN1OHxdyAURumtQI0Nfd0JeTx5edMzJSiZHah7u9mXyATYIokFZ84m0XtnHARYcUj3V_7Ng" alt="옅은 쿨그레이 배경 위에 S자 곡선으로 놓인 매트 블랙 실크 셀프 보타이" class="w-full h-full object-cover">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrD_YYRavUPQ8twcqrwXxjzxHWf8T747jpRQ_CRFQfhGMSsXOE6BkyOtTHDa02QxVeQmwsVx3IXtoRqlLNR2J2jR1V7cVNk-xTaFOPk926tJUBJxo-lfbA3Zl66BRxuCoPn6eyiHo39VP4bAqguoe0UOeDWELjM4GNA4BAhkYSqohwkA2Bv4tiuuRLSgztDroGMGJRg2EGMK44JzGW2sd5YO3PKsUjgEUAVI4fdlwk5Zs5RWNHbkRI3_5O0koz6JBIZsXQ" alt="옅은 쿨그레이 배경 위에 S자 곡선으로 놓인 매트 블랙 실크 셀프 보타이" class="w-full h-full object-cover">
           </div>
           <div class="flex items-center justify-between font-mono-plate text-plate text-slate-gray pt-1">
-            <span>FIG. 03 — MATTE SILK BARATHEA</span>
+            <span>FIG. 01 — MATTE SILK BARATHEA</span>
             <span>UNTIED PROFILE</span>
           </div>
         </div>
@@ -231,16 +181,16 @@
 
   </main>
 
-  <!-- Quiet Minimalist Footer -->
+  <!-- Clean Minimal Footer -->
   <footer class="bg-paper border-t border-rule">
     <div class="max-w-[1440px] mx-auto px-6 md:px-14 py-10 flex flex-col md:flex-row md:items-center justify-between gap-6">
-      <span class="font-serif-editorial text-wordmark text-ink uppercase">SWAIN</span>
+      <span class="swain-wordmark">SWAIN</span>
       <div class="flex flex-wrap items-center gap-8">
         <a href="swain-collection/Collection.html" class="text-nav text-slate-gray hover:text-ink">컬렉션</a>
-        <a href="swain-collection/Collection.html#necktie" class="text-nav text-slate-gray hover:text-ink">넥타이</a>
-        <a href="swain-collection/Collection.html#bowtie" class="text-nav text-slate-gray hover:text-ink">보타이</a>
+        <a href="swain-editorial/EditorialDetail.html" class="text-nav text-slate-gray hover:text-ink">에디토리얼</a>
         <a href="swain-rental-guide/RentalGuide.html" class="text-nav text-slate-gray hover:text-ink">대여 안내</a>
         <a href="swain-lookup/ReservationLookup.html" class="text-nav text-slate-gray hover:text-ink">예약 조회</a>
+        <a href="swain-bag/ShoppingBag.html" class="text-nav text-slate-gray hover:text-ink">장바구니</a>
       </div>
       <span class="font-mono-plate text-plate text-slate-gray">© 2026 SWAIN</span>
     </div>

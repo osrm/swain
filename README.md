@@ -17,3 +17,7 @@ GitHub Pages: main 브랜치 / (root). 메인은 index.html.
 
 ## 한계
 Stitch 이미지 URL과 CDN Tailwind/Google Fonts를 사용하므로 외부 의존성의 지속성은 보장되지 않습니다. 실물 사진과 실제 상품 데이터가 아닙니다. 날짜별 재고, 상품별 상세, 페이지 간 장바구니 상태 및 실제 예약·결제는 미연동입니다. 최대 4점 제한 등 원본 예시 정책은 확정된 운영 정책이 아닙니다. 공개 저장소에 개인정보, 비밀 키, 소싱 정보, 사용권 미확인 레퍼런스를 넣지 않습니다.
+
+
+## Homepage revision
+The simplified three-image Curated Editorial homepage is a provisional design. The prior six-image homepage is preserved at `index-curated-v1.html`. All active pages share a provisional sans-serif wordmark via `assets/wordmark.css`. Other layout and functionality are unchanged.
